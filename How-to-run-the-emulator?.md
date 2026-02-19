@@ -17,7 +17,7 @@ config = {
     "damping" : 0.6,                                # default 0.
     "seed" : 100,                                   # default 42
     "backend" : "cupy",                             # default "numpy"
-    "schedule" : ...                                # discussed below in details
+    "schedule" : ...                                # discussed in the next section
 }
 result = run_qa(config)
 ```
