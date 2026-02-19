@@ -1,1 +1,1 @@
-This is an extended documentation for the quantum annealing emulator.
+This is a documentation for the quantum annealing emulator.
