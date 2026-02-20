@@ -41,3 +41,5 @@ for i in range(nodes_number): # we assume that nodes_number is given
 `seed` is the random seed and `backend` is the array library to use for the computations, for CPU hosted computations it is set to `"numpy"` for GPU hosted computations to `"cupy"`.
 
 The remaining field is `schedule`, in some cases it can be omitted triggering a default schedule. In the next section we discuss it in details together with the quantum annealing process which is being simulated.
+
+`run_qa` returns the quantum annealing result, which is self-explanatory.
