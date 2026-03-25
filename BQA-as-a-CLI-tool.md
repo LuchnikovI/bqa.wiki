@@ -11,7 +11,7 @@ BQA can be used via the CLI interface. To run it, use the following command: `po
     "measurement_threshold" : 0.99,
     "damping" : 0.6,
     "seed" : 100,
-    "backend" : "cupy",
+    "backend" : "numpy",
     "schedule" : {
         "total_time" : 20.0,
         "starting_mixing" : 1.0,
@@ -19,15 +19,15 @@ BQA can be used via the CLI interface. To run it, use the following command: `po
             {
                 "weight" : 0.3,
                 "steps_number" : 100,
-                "final_mixing" : 0.5,
+                "final_mixing" : 0.5
             },
             {
                 "weight" : 0.7,
                 "steps_number" : 150,
-                "final_mixing" : 0.0,
+                "final_mixing" : 0.0
             },
             "get_bloch_vectors",
-            "measure",
+            "measure"
         ]
     }
 }
