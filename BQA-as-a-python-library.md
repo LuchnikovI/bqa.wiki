@@ -1,4 +1,4 @@
-The bqa library exposes a single entry point, the `run_qa` function, which can be imported as follows:
+The BQA library exposes a single entry point, the `run_qa` function, which can be imported as follows:
 
 `from bqa import run_qa`
 
