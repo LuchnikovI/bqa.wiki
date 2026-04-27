@@ -6,3 +6,4 @@
 - [[BQA as a CLI tool]]
 - [[Sources of error]]
 - [[Why simulation can fail?]]
+- [[How to set hyperparameters?]]
