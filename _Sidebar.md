@@ -7,3 +7,4 @@
 - [[Sources of error]]
 - [[Why simulation can fail?]]
 - [[How to set hyperparameters?]]
+- [[How to set schedule?]]
