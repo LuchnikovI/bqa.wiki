@@ -47,7 +47,12 @@ The remaining field is `schedule`, in some cases it can be omitted triggering a 
 Other functions, that are used mostly for debugging, can be imported as follows:
 
 ```
-from bqa import validate_config, canonicalize, full_preprocess, get_metrics
+from bqa import (
+    validate_config,
+    canonicalize,
+    full_preprocess,
+    get_metrics,
+)
 ```
 
 `validate_config` takes a config and checks its correctness, if it is correct it returns the same config with additional field specifying that the config is validated. If it is incorrect, it returns an error message specifying the problem;
