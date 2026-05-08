@@ -17,7 +17,8 @@ config = {
     "damping" : 0.6,                                # default 0.
     "seed" : 100,                                   # default 42
     "backend" : "cupy",                             # default "numpy"
-    "schedule" : ...                                # discussed in the next section
+    "schedule" : ...                                # discussed in next sections
+    "sparsification" : ...                          # discussed in next sections
 }
 result = run_qa(config)
 ```
@@ -40,7 +41,7 @@ for i in range(nodes_number): # we assume that nodes_number is given
 
 `seed` is the random seed and `backend` is the array library to use for the computations, for CPU hosted computations it is set to `"numpy"` for GPU hosted computations to `"cupy"`.
 
-The remaining field is `schedule`, in some cases it can be omitted triggering a default schedule. In the next section we discuss it in details together with the quantum annealing process which is being simulated.
+The remaining fields are `schedule` and `sparsification`, in some cases it can be omitted triggering a default values (for `sparsification` field the default value is `None`). In next sections we discuss them in details together with the quantum annealing process which is being simulated.
 
 `run_qa` returns the quantum annealing result, which is self-explanatory.
 
