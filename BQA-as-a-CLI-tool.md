@@ -76,7 +76,7 @@ x2_total_time:
 	Sets `total_time` twice larger.
 
 ```
-All the CLI tools have the same interface: by default they take config from `stdin` and send result to `stdout`, however, there are parameters that can configure their behavior. For instance, let us see the documentation for `run_qa` that we can see by executing `run_qa --help`:
+All the CLI tools have the same interface: by default they take config from `stdin` and send result to `stdout`, however, there are parameters that can configure their behavior. For instance, let us see the documentation for `run_qa` that we can get by executing `run_qa --help`:
 ```
 Runs quantum annealing simulation using given config.
     
