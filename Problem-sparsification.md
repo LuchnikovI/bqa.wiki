@@ -6,3 +6,5 @@ If a graph contains high-degree nodes, the simulation may become significantly s
 }
 ```
 where `eps` is the allowed total coupling amplitude mass to discard, and `cluster_coupling_amplitude` is a multiplicative factor used to increase the coupling within clusters of auxiliary nodes, which may improve the stability of the emulator in some cases.
+
+Note that if `sparsification` is enabled, Bloch vectors cannot be requested during the simulation. Although the optimization problem is transformed into an equivalent one, the corresponding quantum simulation problem becomes different, and it is unclear how to reconstruct the original Bloch vectors.
