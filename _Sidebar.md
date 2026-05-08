@@ -3,6 +3,7 @@
 - [[Emulator hyperparameters]]
 - [[BQA as a python library]]
 - [[Schedule of the quantum annealing]]
+- [[Problem sparsification]]
 - [[BQA as a CLI tool]]
 - [[Sources of error]]
 - [[Why simulation can fail?]]
