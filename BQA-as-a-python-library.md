@@ -1,8 +1,8 @@
-The BQA library exposes a single entry point, the `run_qa` function, which can be imported as follows:
+The BQA library exposes several functions that work with configs. The single most important one is `run_qa` function, which can be imported as follows:
 
 `from bqa import run_qa`
 
-This function accepts a single dictionary that fully describes the simulation task. Below is an example of how to use it:
+This function accepts a single dictionary (a config) that fully describes the simulation task. Below is an example of how to use it:
 
 ```
 config = {
@@ -22,7 +22,7 @@ config = {
 result = run_qa(config)
 ```
 
-One can see that all fields are optional, except `edges`, and all of them have default values. Hyperparameters `max_bond_dim`, `bp_eps`, `pinv_eps`, `max_bp_iters_number`, `measurement_threshold`, `damping` are described in detains in the hyperparameters section. Fields `edges`, `nodes` and `default_field` describe the energy function to minimize:
+One can see that all fields in the config are optional, except `edges`, and all of them have default values. Hyperparameters `max_bond_dim`, `bp_eps`, `pinv_eps`, `max_bp_iters_number`, `measurement_threshold`, `damping` are described in detains in the hyperparameters section. Fields `edges`, `nodes` and `default_field` describe the energy function to minimize:
 
 $$H(\mathbf{x}) = \sum_{(i, j)\in E} J_{ij} x_i x_j + \sum_{i \in V} h_i x_i,\quad \text{where} \ x\in[-1, 1],$$
 
@@ -43,3 +43,17 @@ for i in range(nodes_number): # we assume that nodes_number is given
 The remaining field is `schedule`, in some cases it can be omitted triggering a default schedule. In the next section we discuss it in details together with the quantum annealing process which is being simulated.
 
 `run_qa` returns the quantum annealing result, which is self-explanatory.
+
+Other functions, that are used mostly for debugging, can be imported as follows:
+
+```
+from bqa import validate_config, canonicalize, full_preprocess, get_metrics
+```
+
+`validate_config` takes a config and checks its correctness, if it is correct it returns the same config with additional field specifying that the config is validated. If it is incorrect, it returns an error message specifying the problem;
+
+`canonicalize` takes a config and performs validation and desugaring, adding missing fields and shaping existed fields into a canonical form. If the config is wrong, it shows the error same as `validate_config`;
+
+`full_preprocess` takes a config and performs validation, desugaring and sparsification, adding missing fields and sparsifying the graph. If the config is wrong, it shows the error same as `validate_config`;
+
+`get_metrics` returns some statistics of the optimization problem after sparsification.
